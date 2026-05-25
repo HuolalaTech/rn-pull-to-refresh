@@ -1,0 +1,59 @@
+{
+  "name" : "rn-pull-to-refresh",
+  "description" : "A react-native PullToRefresh component.",
+  "version" : "0.1.0",
+  "main" : "./dist/index.js",
+  "typings" : "./dist/index.d.ts",
+  "react-native" : "src/index",
+  "nativePackage" : true,
+  "codegenConfig" : {
+    "name" : "RNPullToRefreshSpec",
+    "type" : "all",
+    "jsSrcsDir" : "src",
+    "android" : {
+      "javaPackageName" : "com.reactnative.pulltorefresh"
+    }
+  },
+  "files" : [ "src", "dist", "android", "ios", "RNPullToRefresh.podspec", "!android/build", "!ios/build", "!**/__tests__" ],
+  "repository" : "https://github.com/sdcxtech/react-native-troika",
+  "homepage" : "https://github.com/sdcxtech/react-native-troika/tree/master/packages/pull-to-refresh/README.md",
+  "author" : "sdcx",
+  "license" : "MIT",
+  "keywords" : [ "react-native", "pull-to-refresh", "refresh-control" ],
+  "scripts" : {
+    "build" : "rm -rf ./dist && tsc -p tsconfig.json",
+    "prepare" : "npm run build",
+    "tsc" : "tsc",
+    "test" : "jest",
+    "lint" : "eslint . --fix --ext .js,.jsx,.ts,.tsx"
+  },
+  "peerDependencies" : {
+    "react" : ">=16.8",
+    "react-native" : ">=0.60"
+  },
+  "devDependencies" : {
+    "@babel/core" : "^7.25.2",
+    "@babel/preset-env" : "^7.25.3",
+    "@babel/runtime" : "^7.25.0",
+    "@react-native-community/cli" : "18.0.0",
+    "@react-native-community/cli-platform-android" : "18.0.0",
+    "@react-native-community/cli-platform-ios" : "18.0.0",
+    "@react-native/babel-preset" : "0.79.2",
+    "@react-native/eslint-config" : "0.79.2",
+    "@react-native/metro-config" : "0.79.2",
+    "@react-native/typescript-config" : "0.79.2",
+    "@types/jest" : "^29.5.13",
+    "@types/react" : "^19.0.0",
+    "@types/react-test-renderer" : "^19.0.0",
+    "babel-plugin-module-resolver" : "^5.0.2",
+    "eslint" : "^8.19.0",
+    "jest" : "^29.6.3",
+    "patch-package" : "^8.0.0",
+    "postinstall-postinstall" : "^2.1.0",
+    "prettier" : "2.8.8",
+    "react-test-renderer" : "19.0.0",
+    "typescript" : "5.0.4",
+    "react" : "19.0.0",
+    "react-native" : "0.79.2"
+  }
+}
